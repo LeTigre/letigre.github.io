@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Andrii Kovalenko, portfolio</title>
+<meta name="claude:search" content="Personal portfolio of a game developer and teacher, in English and Ukrainian. Shows browser and Roblox games with gameplay clips, a team of AI agents that edits a Unity game, programming courses, short videos, work history and contacts. Dark violet stage look with yellow and pink. Also a resume or CV page.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23ffc933'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%231d0b36'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Games, AI agents for Unity, programming courses and short videos by Andrii Kovalenko.">
+<link rel="canonical" href="https://letigre.github.io/">
+<meta property="og:title" content="Andrii Kovalenko, portfolio">
+<meta property="og:description" content="Games, AI agents for Unity, programming courses and short videos.">
+<meta property="og:image" content="https://letigre.github.io/media/hero.jpg">
+<meta property="og:url" content="https://letigre.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Onest:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--plum:#1d0b36;--stage:#2d1454;--yellow:#ffc933;--pink:#ff5aa8;--cream:#fff5e4;--night:#0d1440;--ink:#1d0b36}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+html[lang=en] [lang=uk],html[lang=uk] [lang=en]{display:none}
+body{margin:0;background:var(--plum);color:#fff;font:17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3{font-family:"Dela Gothic One",Onest,Impact,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.6vw,68px)}
+h2{font-size:clamp(30px,4vw,48px)}
+h3{font-size:clamp(25px,2.8vw,36px)}
+p{margin:0;max-width:62ch}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:4px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}
+.in{max-width:1240px;margin-inline:auto}
+.light{background:var(--cream);color:var(--ink)}
+.light :focus-visible,.sun :focus-visible{outline-color:var(--ink)}
+
+header{position:sticky;top:0;z-index:5;background:var(--plum);padding:0 max(5vw,20px)}
+header .in{display:flex;align-items:center;gap:24px;height:60px}
+header a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+header a:hover{color:var(--yellow)}
+header .me{font-weight:700;white-space:nowrap}
+nav{display:flex;gap:22px;margin-left:auto}
+.lang{display:flex;border:2px solid #ffffff55;border-radius:99px;overflow:hidden;flex:none}
+.lang button{all:unset;cursor:pointer;min-width:46px;min-height:40px;text-align:center;font-weight:700;font-size:14px}
+.lang button:focus-visible{outline:3px solid var(--yellow);outline-offset:-3px;border-radius:99px}
+.lang button[aria-pressed=true]{background:var(--yellow);color:var(--ink)}
+
+.hero{position:relative;min-height:clamp(560px,calc(100vh - 60px),860px);display:grid;align-items:end;overflow:hidden;isolation:isolate}
+.hero video{position:absolute;inset:0 0 0 auto;width:84%;height:100%;object-fit:cover;object-position:62% 50%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#1d0b36 16%,#1d0b36c0 36%,#1d0b3600 58%),linear-gradient(0deg,#1d0b36 0,#1d0b3600 30%)}
+.hero .band{padding-block:48px 56px}
+.hero .txt{max-width:560px;display:grid;gap:22px}
+.hero p{font-size:clamp(18px,1.7vw,21px);line-height:1.45}
+.hero small{font-size:14px;color:#e6d9f7;max-width:46ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 22px;border-radius:99px;background:var(--yellow);color:var(--ink);font-weight:700;text-decoration:none;border:2px solid var(--yellow)}
+.btn:hover{background:#fff;border-color:#fff}
+.btn.line{background:none;color:#fff;border-color:#fff}
+.btn.line:hover{background:#fff;color:var(--ink)}
+.light .btn,.sun .btn{background:var(--ink);border-color:var(--ink);color:#fff}
+.light .btn:hover{background:var(--pink);border-color:var(--pink);color:var(--ink)}
+
+.row{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:center}
+.row.flip>:first-child{order:2}
+.row .t{display:grid;gap:16px;justify-items:start}
+.shot{border-radius:14px;overflow:hidden;background:#000}
+.shot>*{width:100%}
+.tools{font-size:15px;opacity:.85}
+.city{background:var(--stage)}
+.city .big{font-size:clamp(17px,1.5vw,19px)}
+.sound{position:relative;overflow:hidden;isolation:isolate;background:#150a33}
+.sound .bg{position:absolute;inset:auto 0 0;width:100%;height:126%;object-fit:cover;z-index:-2}
+.sound::after{content:"";position:absolute;inset:0;z-index:-1;background:#150a33b8}
+.wings{background:var(--pink);color:var(--ink)}
+.wings .btn{background:var(--ink);border-color:var(--ink);color:#fff}
+.pair{display:grid;gap:14px}
+.extra{display:flex;align-items:center;gap:14px;border-top:2px solid #1d0b3640;padding-top:14px;font-size:16px}
+.extra img{width:92px;height:92px;flex:none;object-fit:contain}
+
+.ask{background:var(--ink);color:#fff;border-radius:14px;padding:20px 24px;font-size:19px;line-height:1.45;margin:28px 0 0;max-width:none}
+.ask b{display:block;font-size:14px;color:var(--yellow);margin-bottom:4px}
+.steps{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.steps li{background:#fff;border-radius:14px;padding:18px 20px;font-size:16px}
+.steps b{display:block;font-size:18px;margin-bottom:4px}
+.steps li:last-child{background:var(--yellow)}
+.agents .row{margin-top:clamp(32px,4vw,56px);align-items:start}
+.cost{display:grid;gap:12px;width:100%}
+.cost div{display:grid;grid-template-columns:136px minmax(0,1fr);gap:4px 12px;align-items:center;font-size:16px}
+.cost i{display:block;height:30px;border-radius:6px;background:var(--ink)}
+.cost span{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.cost .hot i{background:var(--pink)}
+.note{font-size:14px;opacity:.8}
+
+.sun{background:var(--yellow);color:var(--ink)}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin:36px 0 40px}
+.nums div{border-top:4px solid var(--ink);padding-top:14px;font-size:16px}
+.nums strong{display:block;font:400 clamp(46px,6vw,84px)/1 "Dela Gothic One",Onest,sans-serif;margin-bottom:8px;white-space:nowrap}
+.nums b{display:block;font-size:18px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(24px,4vw,64px)}
+
+.sky{background:var(--night)}
+.sky .row{grid-template-columns:minmax(0,4fr) minmax(0,7fr);align-items:start}
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.8vw,22px)}
+.reels a{text-decoration:none;display:grid;gap:10px;align-content:start;font-size:15px;line-height:1.4}
+.reels img{border-radius:14px;width:100%;aspect-ratio:9/16;object-fit:cover}
+.reels strong{display:block;font:400 clamp(20px,2.5vw,34px)/1.1 "Dela Gothic One",Onest,sans-serif;color:var(--yellow)}
+.reels a:hover u{color:var(--yellow)}
+
+.jobs{list-style:none;margin:32px 0 0;padding:0}
+.jobs li{display:grid;grid-template-columns:215px minmax(0,1fr);gap:4px 28px;padding:18px 0;border-top:2px solid #1d0b3626}
+.jobs time{font-weight:700}
+.jobs b{font-size:18px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,3vw,48px);margin-top:44px}
+.cols h3{font-size:21px;margin-bottom:10px}
+.cols p{font-size:16px}
+.cols p+p{margin-top:8px}
+
+footer .row{grid-template-columns:minmax(0,3fr) minmax(0,8fr)}
+footer .face{width:min(260px,70%);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:8px solid var(--yellow)}
+.links{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px;width:100%}
+.links a{display:block;padding:10px 0;overflow-wrap:anywhere}
+.links b{display:block;font-size:14px;color:var(--yellow)}
+.pause{all:unset;cursor:pointer;font-size:14px;text-decoration:underline;text-underline-offset:3px;min-height:44px;display:inline-flex;align-items:center}
+.pause:focus-visible{outline:3px solid var(--yellow)}
+
+@media(max-width:900px){
+ nav a:not(:last-child){display:none}
+ .hero video{width:100%;object-position:58% 50%}
+ .hero::after{background:linear-gradient(0deg,#1d0b36 32%,#1d0b36b8 52%,#1d0b3600 76%)}
+ .hero{min-height:860px}
+ .row,.sky .row,footer .row,.two{grid-template-columns:minmax(0,1fr)}
+ .row.flip>:first-child{order:0}
+ .steps,.nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cols{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ body{font-size:16px}
+ .hero{min-height:0;display:block;background:var(--plum)}
+ .hero video{position:static;width:100%;height:64vw;object-position:62% 50%}
+ .hero::after{display:none}
+ .hero .band{padding-block:28px 44px}
+ .steps{grid-template-columns:minmax(0,1fr)}
+ .jobs li{grid-template-columns:minmax(0,1fr)}
+ .links{grid-template-columns:minmax(0,1fr)}
+ .cost div{grid-template-columns:minmax(0,1fr)}
+ .reels{grid-template-columns:repeat(3,64vw);overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px}
+ .reels a{scroll-snap-align:start}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header><div class="in">
+  <a class="me" href="#top"><span lang="en">Andrii Kovalenko</span><span lang="uk">Андрій Коваленко</span></a>
+  <nav>
+    <a href="#games"><span lang="en">Games</span><span lang="uk">Ігри</span></a>
+    <a href="#agents"><span lang="en">AI agents</span><span lang="uk">ШІ-агенти</span></a>
+    <a href="#courses"><span lang="en">Courses</span><span lang="uk">Курси</span></a>
+    <a href="#video"><span lang="en">Video</span><span lang="uk">Відео</span></a>
+    <a href="#experience"><span lang="en">Experience</span><span lang="uk">Досвід</span></a>
+    <a href="#contact"><span lang="en">Contact</span><span lang="uk">Контакти</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language / Мова">
+    <button type="button" id="lang-en" data-set="en" aria-pressed="true">EN</button>
+    <button type="button" id="lang-uk" data-set="uk" aria-pressed="false">УКР</button>
+  </div>
+</div></header>
+
+<main id="top">
+
+<section class="hero">
+  <video src="media/hero.mp4" poster="media/hero.jpg" muted loop playsinline preload="auto" aria-label="Gameplay: a dancer in a red cap breaks on a stage, the crowd watches"></video>
+  <div class="band"><div class="in"><div class="txt">
+    <h1><span lang="en">Andrii Kovalenko</span><span lang="uk">Андрій Коваленко</span></h1>
+    <p><span lang="en">I make games and teach people how to make them. My latest project is a team of AI agents that changes a Unity game from a text request.</span><span lang="uk">Роблю ігри та вчу інших їх робити. Мій останній проєкт: команда ШІ-агентів, яка змінює гру на Unity за текстовим завданням.</span></p>
+    <div class="btns">
+      <a class="btn" href="https://let1gre.itch.io/breakdance-destroy-everything"><span lang="en">Play this game in the browser</span><span lang="uk">Зіграти в цю гру в браузері</span></a>
+      <a class="btn line" href="#contact"><span lang="en">Contact me</span><span lang="uk">Написати мені</span></a>
+    </div>
+    <small><span lang="en">On screen is my game Breakdance: Destroy Everything. Before IT I ran a dance school and taught breakdance there.</span><span lang="uk">На екрані моя гра Breakdance: Destroy Everything. До IT я мав власну школу танців і викладав там брейк-данс.</span></small>
+  </div></div></div>
+</section>
+
+<section class="band city" id="games"><div class="in row">
+  <div class="shot"><video src="media/city.mp4" poster="media/city.jpg" muted loop playsinline preload="none" aria-label="Gameplay: the dancer spins and skyscrapers fall around him"></video></div>
+  <div class="t">
+    <h2>Breakdance: Destroy Everything</h2>
+    <p class="big"><span lang="en">A rhythm game that started at Uplifting Game Jam, where the theme was puns. In Battle mode you take turns with a rival and choose every step, spin and freeze, and judges pick the winner. In Destroy mode your moves smash the bedroom, then the street, then the whole city.</span><span lang="uk">Ритм-гра, яка почалася на Uplifting Game Jam, де темою були каламбури. У батлі ви з суперником танцюєте по черзі, самі обираєте кожен крок, оберт і фриз, а судді називають переможця. У режимі руйнування танець розносить спальню, потім вулицю, потім усе місто.</span></p>
+    <p class="tools">TypeScript, three.js, Rapier, Web Audio</p>
+    <a class="btn" href="https://let1gre.itch.io/breakdance-destroy-everything"><span lang="en">Play on itch.io</span><span lang="uk">Грати на itch.io</span></a>
+  </div>
+</div></section>
+
+<section class="band sound">
+  <img class="bg" src="media/sound-city.jpg" alt="" loading="lazy">
+  <div class="in row flip">
+    <div class="shot"><img src="media/sound.jpg" width="1100" height="619" loading="lazy" alt="Soundbringer: a small robot, sound blocks on platforms and the path of its jumps"></div>
+    <div class="t">
+      <h2>Soundbringer</h2>
+      <p><span lang="en">A music puzzle that started at Bezi Jam 15. You place blocks and press Play, and a wind-up robot runs on the beat to wake his friends. There are 20 rooms, and automated tests check that every one of them can be solved.</span><span lang="uk">Музична головоломка, яка почалася на Bezi Jam 15. Розставляєте блоки, тиснете Play, і заводний робот біжить у ритмі музики будити друзів. У грі 20 кімнат, і автоматичні тести перевіряють, що кожну можна пройти.</span></p>
+      <p class="tools">TypeScript, Web Audio</p>
+      <a class="btn" href="https://let1gre.itch.io/soundbringer"><span lang="en">Play on itch.io</span><span lang="uk">Грати на itch.io</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band wings"><div class="in row">
+  <div class="pair">
+    <div class="shot"><img src="media/wings.jpg" width="1200" height="675" loading="lazy" alt="Wings UGC Creator cover: a girl paints white wings pink"></div>
+    <div class="shot"><video src="media/wings.mp4" poster="media/wings-card.jpg" muted loop playsinline preload="none" aria-label="In the game: the screen where you choose a wing shape"></video></div>
+  </div>
+  <div class="t">
+    <h2>Wings UGC Creator</h2>
+    <p><span lang="en">A Roblox game where players design their own wings. They choose one of 25 shapes, paint it, add patterns and stickers, and try the result on their avatar. A finished design can be bought as a real accessory and worn in other Roblox games. There are also sky islands to fly to and a race through gates. It is built on Roblox's open Avatar Creator sample.</span><span lang="uk">Гра в Roblox, де гравці створюють власні крила. Обирають одну з 25 форм, розфарбовують, додають візерунки й наліпки та приміряють на свій аватар. Готові крила можна купити як справжній аксесуар і носити в інших іграх Roblox. Ще там можна літати на небесні острови й пройти гонку крізь ворота. Основа гри: відкритий зразок Avatar Creator від Roblox.</span></p>
+    <p class="tools">Roblox Studio, Luau, Blender</p>
+    <a class="btn" href="https://www.roblox.com/games/81673203101453"><span lang="en">Open on Roblox</span><span lang="uk">Відкрити в Roblox</span></a>
+    <div class="extra"><img src="media/wagasa.png" alt="Sakura Wagasa, a white umbrella with red flowers" loading="lazy">
+      <p><span lang="en">I also make 3D accessories for the Roblox marketplace. This one is <a href="https://www.roblox.com/catalog/101799969038306">Sakura Wagasa</a>, a Japanese umbrella worn on the back.</span><span lang="uk">Ще роблю 3D-аксесуари для маркетплейсу Roblox. Це <a href="https://www.roblox.com/catalog/101799969038306">Sakura Wagasa</a>, японська парасолька, яку носять на спині.</span></p></div>
+  </div>
+</div></section>
+
+<section class="band light agents" id="agents"><div class="in">
+  <h2><span lang="en">TDAgents: six AI agents work on my Unity game</span><span lang="uk">TDAgents: шість ШІ-агентів працюють над моєю грою на Unity</span></h2>
+  <p class="ask"><b><span lang="en">A task from the demo</span><span lang="uk">Завдання з демо</span></b><span lang="en">"Add a new tower, Poison LV1: damage 6, fire rate 3 shots a second, range 10, green projectile. It costs 60 gold."</span><span lang="uk">«Додай нову вежу Poison LV1: шкода 6, 3 постріли на секунду, радіус 10, зелений снаряд. Коштує 60 золота».</span></p>
+  <ol class="steps">
+    <li><b><span lang="en">Planner</span><span lang="uk">Планувальник</span></b><span lang="en">Reads the project, writes a plan and the checks the result must pass.</span><span lang="uk">Читає проєкт, пише план і перевірки, які має пройти результат.</span></li>
+    <li><b><span lang="en">Coder, artist, balancer or level designer</span><span lang="uk">Програміст, художник, балансер або дизайнер рівнів</span></b><span lang="en">Changes the code, the art, the numbers or the map.</span><span lang="uk">Змінює код, графіку, числа чи карту.</span></li>
+    <li><b>QA</b><span lang="en">Builds the game, has a bot play a match and looks at the screenshots.</span><span lang="uk">Збирає гру, запускає бота на матч і дивиться скриншоти.</span></li>
+    <li><b><span lang="en">Accepted or undone</span><span lang="uk">Прийнято або скасовано</span></b><span lang="en">After three failed attempts the project goes back to where it was.</span><span lang="uk">Після трьох невдалих спроб проєкт повертається до початкового стану.</span></li>
+  </ol>
+  <div class="row">
+    <div class="pair"><div class="shot"><img src="media/td.jpg" width="1280" height="720" loading="lazy" alt="My Tower Defence game in Unity: towers, a road and a build menu"></div>
+      <p class="note"><span lang="en">My Tower Defence in Unity 6, about 2,900 lines of my C#. The models come from asset packs. The level designer agent made this road longer.</span><span lang="uk">Мій Tower Defence на Unity 6, близько 2900 рядків мого коду на C#. Моделі з готових наборів. Дорогу на цій карті подовжив агент-дизайнер рівнів.</span></p></div>
+    <div class="t">
+      <h3><span lang="en">16 test tasks with hidden checks</span><span lang="uk">16 тестових завдань із прихованими перевірками</span></h3>
+      <div class="cost">
+        <div><b>Opus 5.5</b><span><i style="width:58%"></i>16/16, $0.80</span></div>
+        <div><b>Sonnet 5.5</b><span><i style="width:21.7%"></i>16/16, $0.30</span></div>
+        <div><b><span lang="en">Router</span><span lang="uk">Маршрутизатор</span></b><span><i style="width:17.1%"></i>16/16, $0.24</span></div>
+        <div class="hot"><b>Haiku 5.5</b><span><i style="width:2.4%"></i>15/16, $0.03</span></div>
+      </div>
+      <p class="note"><span lang="en">Solved tasks and cost per task. One game, one full run per model; two tasks were re-run after I fixed a wrong test and a missing tool. The router picks a model for each task and role.</span><span lang="uk">Виконані завдання й ціна одного завдання. Одна гра, один повний прогін на модель; два завдання перезапущено після того, як я виправив хибний тест і додав інструмент. Маршрутизатор сам обирає модель для кожного завдання й ролі.</span></p>
+      <p><span lang="en">The repository also has three MCP servers, a task queue, agent memory, a small model I fine-tuned for the router (still weaker than Haiku, so it is off by default), and write-ups of seven real failures.</span><span lang="uk">У репозиторії також три MCP-сервери, черга завдань, пам'ять агентів, невелика модель, яку я донавчив для маршрутизатора (поки слабша за Haiku, тому типово вимкнена), і розбори семи справжніх збоїв.</span></p>
+      <p class="tools">Python, C#, Claude Agent SDK, MCP, SQLite, FLUX.2, Hunyuan3D, LoRA, Docker, GitHub Actions</p>
+      <a class="btn" href="https://github.com/LeTigre/TDAgents"><span lang="en">Code and demo on GitHub</span><span lang="uk">Код і демо на GitHub</span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band sun" id="courses"><div class="in">
+  <h2><span lang="en">Courses I wrote for IT schools</span><span lang="uk">Курси, які я написав для IT-шкіл</span></h2>
+  <div class="nums">
+    <div><strong>45+</strong><b>Roblox Studio</b><span lang="en">lessons, Prana School</span><span lang="uk">уроків, Prana School</span></div>
+    <div><strong>30</strong><b>Unity</b><span lang="en">lessons in two courses, 2D and 3D, StartUp IT Academy</span><span lang="uk">уроків у двох курсах, 2D і 3D, StartUp IT Academy</span></div>
+    <div><strong>20</strong><b>Scratch</b><span lang="en">lessons, Prana School</span><span lang="uk">уроків, Prana School</span></div>
+    <div><strong>6</strong><b><span lang="en">Teacher training</span><span lang="uk">Підготовка вчителів</span></b><span lang="en">sessions for teachers new to programming, Prana School</span><span lang="uk">занять для вчителів без досвіду програмування, Prana School</span></div>
+  </div>
+  <div class="two">
+    <p><span lang="en">I start by meeting the client and agreeing on what the course should be. Game development courses are built from small games that get harder one by one. Students publish each game and show it to parents and friends, which keeps them motivated.</span><span lang="uk">Починаю із зустрічі із замовником: домовляємося, яким має бути курс. Курси з розробки ігор будую з невеликих ігор, складність росте від гри до гри. Кожну гру учень публікує і показує батькам та друзям, це його мотивує.</span></p>
+    <p><span lang="en">Every lesson is a step-by-step script with screenshots, a checklist of goals for the teacher and homework with criteria. I go through each lesson myself before handing it over. I have taught game development and programming since 2022, to more than 90 students, children and adults. Lessons are online, one on one or in groups of up to three.</span><span lang="uk">Кожен урок написаний покроково, зі скриншотами, чеклистом цілей для вчителя і домашнім завданням з критеріями. Перед здачею сам проходжу кожен урок. Програмування й розробку ігор викладаю з 2022 року, у мене було понад 90 учнів, діти й дорослі. Заняття онлайн, індивідуально або в групах до трьох людей.</span></p>
+  </div>
+</div></section>
+
+<section class="band sky" id="video"><div class="in row">
+  <div class="t">
+    <h2><span lang="en">Short videos</span><span lang="uk">Короткі відео</span></h2>
+    <p><span lang="en">I run Space is You, a channel about astrology and events in the sky. I make the videos with Remotion, Blender and Claude Code, in English and Ukrainian.</span><span lang="uk">Веду канал Space is You про астрологію й події на небі. Відео роблю в Remotion, Blender і Claude Code, англійською та українською.</span></p>
+    <p class="tools"><span lang="en">View counts are from my Meta statistics, October to December 2026.</span><span lang="uk">Перегляди з моєї статистики Meta, жовтень-грудень 2026.</span></p>
+    <a class="btn line" href="https://www.instagram.com/spacedistributor/"><span lang="en">Channel on Instagram</span><span lang="uk">Канал в Instagram</span></a>
+  </div>
+  <div class="reels">
+    <a href="https://www.instagram.com/spacedistributor/reel/Dey35VihumP/"><img src="media/mars.jpg" alt="" loading="lazy"><span><strong><span lang="en">1.4M</span><span lang="uk">1,4 млн</span></strong><span lang="en">views on Instagram</span><span lang="uk">переглядів в Instagram</span><br><u>Earth and Mars Draw a Flower Every 15 Years</u></span></a>
+    <a href="https://www.facebook.com/reel/3263431583854271/"><img src="media/decsky.jpg" alt="" loading="lazy"><span><strong><span lang="en">903K</span><span lang="uk">903 тис.</span></strong><span lang="en">views on Facebook</span><span lang="uk">переглядів у Facebook</span><br><u>December 2026 Sky: 4 Nights You'll Want to Save</u></span></a>
+    <a href="https://www.instagram.com/reel/DgPxKwThdeN/"><img src="media/gemin.jpg" alt="" loading="lazy"><span><strong><span lang="en">605K</span><span lang="uk">605 тис.</span></strong><span lang="en">views on Instagram</span><span lang="uk">переглядів в Instagram</span><br><u>Dec 13: Earth Hits This</u></span></a>
+  </div>
+</div></section>
+
+<section class="band light" id="experience"><div class="in">
+  <h2><span lang="en">Experience</span><span lang="uk">Досвід</span></h2>
+  <ol class="jobs">
+    <li><time><span lang="en">Mar 2026 to present</span><span lang="uk">з 03.2026</span></time><div><b>Prana School</b><br><span lang="en">Curriculum developer and teacher trainer. Wrote the Scratch, Roblox Studio and teacher training courses.</span><span lang="uk">Методист і тренер вчителів. Створив курси Scratch, Roblox Studio і курс підготовки вчителів.</span></div></li>
+    <li><time><span lang="en">Jun 2024 to present</span><span lang="uk">з 06.2024</span></time><div><b><span lang="en">Academy of Future Professions</span><span lang="uk">Академія професій майбутнього</span></b><br><span lang="en">Game development and AI teacher, online. Scratch, Roblox Studio, Unity and working with AI, on my own curriculum.</span><span lang="uk">Викладач геймдеву та ШІ, онлайн. Scratch, Roblox Studio, Unity і робота з ШІ за власною програмою.</span></div></li>
+    <li><time><span lang="en">Apr 2024 to Apr 2026</span><span lang="uk">04.2024 - 04.2026</span></time><div><b>Digital Skill Hub</b><br><span lang="en">Programming and game development teacher, online.</span><span lang="uk">Викладач програмування та геймдеву, онлайн.</span></div></li>
+    <li><time><span lang="en">Dec 2022 to Sep 2023</span><span lang="uk">12.2022 - 09.2023</span></time><div><b>StartUp IT Academy</b><br><span lang="en">Curriculum developer for game development. Wrote two Unity courses, trained teachers to run them and recorded video lessons.</span><span lang="uk">Методист курсів геймдеву. Написав два курси Unity, навчив за ними вчителів і записав відеоуроки.</span></div></li>
+    <li><time><span lang="en">Jul 2022 to Dec 2023</span><span lang="uk">07.2022 - 12.2023</span></time><div><b><span lang="en">Academy of Future Professions, Cherkasy</span><span lang="uk">Академія професій майбутнього, Черкаси</span></b><br><span lang="en">Programming and game development teacher, in the classroom. Roblox Studio and Unity.</span><span lang="uk">Викладач програмування та геймдеву, очно. Roblox Studio і Unity.</span></div></li>
+    <li><time><span lang="en">Jan 2019 to Jun 2022</span><span lang="uk">01.2019 - 06.2022</span></time><div><b><span lang="en">My own dance school, Cherkasy</span><span lang="uk">Власна школа танців, Черкаси</span></b><br><span lang="en">Founder and teacher. Breakdance, dance improvisation and contact improvisation.</span><span lang="uk">Засновник і викладач. Брейк-данс, танцювальна й контактна імпровізація.</span></div></li>
+  </ol>
+  <div class="cols">
+    <div><h3><span lang="en">Tools</span><span lang="uk">Інструменти</span></h3>
+      <p><span lang="en">Games: Unity, Roblox Studio, three.js, Scratch, Blender.</span><span lang="uk">Ігри: Unity, Roblox Studio, three.js, Scratch, Blender.</span></p>
+      <p><span lang="en">Code: C#, Luau, TypeScript, JavaScript, Python, HTML and CSS, Git, Docker.</span><span lang="uk">Код: C#, Luau, TypeScript, JavaScript, Python, HTML і CSS, Git, Docker.</span></p></div>
+    <div><h3><span lang="en">Working with AI</span><span lang="uk">Робота з ШІ</span></h3>
+      <p><span lang="en">Claude Code, Codex, Antigravity, ChatGPT, Claude, Gemini, DeepSeek, Grok, local models. I write my game code with Claude Code and build my own MCP servers and Telegram bots.</span><span lang="uk">Claude Code, Codex, Antigravity, ChatGPT, Claude, Gemini, DeepSeek, Grok, локальні моделі. Код ігор пишу з Claude Code, роблю власні MCP-сервери й Telegram-ботів.</span></p>
+      <p><span lang="en">Images, sound and video: Google Flow, Nano Banana, ComfyUI, Hunyuan3D, Suno, Gemini TTS, Remotion. I use them for the art and music in my games too.</span><span lang="uk">Зображення, звук і відео: Google Flow, Nano Banana, ComfyUI, Hunyuan3D, Suno, Gemini TTS, Remotion. Ними ж роблю графіку й музику для своїх ігор.</span></p></div>
+    <div><h3><span lang="en">Education and languages</span><span lang="uk">Освіта й мови</span></h3>
+      <p><span lang="en">Cherkasy National University, BSc in Computer Science, 2007 to 2012. GeekHub, Junior Unity Developer diploma, 2016.</span><span lang="uk">Черкаський національний університет, бакалавр комп'ютерних наук, 2007-2012. GeekHub, диплом Junior Unity Developer, 2016.</span></p>
+      <p><span lang="en">Ukrainian is my native language. In English I read and write technical texts; my spoken English is basic.</span><span lang="uk">Українська рідна. Англійською читаю й пишу технічні тексти, розмовна базова.</span></p></div>
+  </div>
+</div></section>
+</main>
+
+<footer class="band" id="contact"><div class="in row">
+  <img class="face" src="media/photo.jpg" width="480" height="480" loading="lazy" alt="Andrii Kovalenko">
+  <div class="t">
+    <h2><span lang="en">Write to me</span><span lang="uk">Напишіть мені</span></h2>
+    <p><span lang="en">I live in Cherkasy, Ukraine, and work remotely. I am open to work on games and AI tools for games, to writing courses and to teaching online. Email or Telegram is best.</span><span lang="uk">Живу в Черкасах, працюю дистанційно. Беруся за ігри та ШІ-інструменти для ігор, за написання курсів і за онлайн-уроки. Найзручніше поштою або в Telegram.</span></p>
+    <ul class="links">
+      <li><a href="mailto:itskovalenko@gmail.com"><b>Email</b>itskovalenko@gmail.com</a></li>
+      <li><a href="https://t.me/itskovalenko"><b>Telegram</b>@itskovalenko</a></li>
+      <li><a href="https://www.linkedin.com/in/andrii-kovalenko-93aa76279/"><b>LinkedIn</b>andrii-kovalenko-93aa76279</a></li>
+      <li><a href="https://github.com/LeTigre"><b>GitHub</b>github.com/LeTigre</a></li>
+      <li><a href="https://let1gre.itch.io/"><b>itch.io</b>let1gre.itch.io</a></li>
+    </ul>
+    <button class="pause" type="button" id="motion" aria-pressed="false"><span lang="en">Stop all clips on this page</span><span lang="uk">Зупинити всі ролики на сторінці</span></button>
+  </div>
+</div></footer>
+
+<script>
+{
+  const root = document.documentElement, buttons = document.querySelectorAll('[data-set]');
+  const setLang = (l, keep) => {
+    root.lang = l;
+    buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.set === l));
+    if (keep) try { localStorage.setItem('portfolio-lang', l); } catch {}
+  };
+  // #uk и #en в адресе открывают страницу сразу на нужном языке
+  const fromHash = () => { const h = location.hash.slice(1); if (h === 'en' || h === 'uk') { setLang(h); return true; } };
+  if (!fromHash()) {
+    let saved; try { saved = localStorage.getItem('portfolio-lang'); } catch {}
+    setLang(saved === 'uk' || saved === 'en' ? saved : /^(uk|ru)/.test(navigator.language) ? 'uk' : 'en');
+  }
+  addEventListener('hashchange', fromHash);
+  buttons.forEach(b => b.addEventListener('click', () => setLang(b.dataset.set, true)));
+
+  // ролики играют, только пока видны
+  const clips = [...document.querySelectorAll('video')], seen = new Set();
+  let still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const motion = document.getElementById('motion');
+  const run = () => clips.forEach(v => !still && seen.has(v) ? v.play().catch(() => {}) : v.pause());
+  const watch = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); run(); }, { threshold: .2 });
+  clips.forEach(v => watch.observe(v));
+  motion.setAttribute('aria-pressed', still);
+  motion.addEventListener('click', () => {
+    still = !still; motion.setAttribute('aria-pressed', still); run();
+    motion.innerHTML = still ? '<span lang="en">Play the clips again</span><span lang="uk">Увімкнути ролики знову</span>'
+                             : '<span lang="en">Stop all clips on this page</span><span lang="uk">Зупинити всі ролики на сторінці</span>';
+  });
+}
+</script>
+</body>
+</html>
